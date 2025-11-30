@@ -32,12 +32,6 @@ config.permissions = {
     <img width="60%" height="auto" alt="fingerprint_at_vehicle_door" src="https://github.com/user-attachments/assets/f6e3bbe3-b222-4469-8f96-7277eb57952f" />
 </p>
 
-<p align="center">
-    <img width="100" height="100" src="https://github.com/user-attachments/assets/90a00208-ce23-4bd0-aa55-4200bf100ff4" />
-    <img width="100" height="100" src="https://github.com/user-attachments/assets/3b9be3f4-96c1-465c-a825-7e1a631f648f" />
-    <img width="100" height="100" src="https://github.com/user-attachments/assets/f23c27d8-4f77-4e62-834c-275e6352bbc8" />
-</p>
-
 #### Fingerprints on weapons
 Players leave fingerprints on **weapon items** when equipping them.
 Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint from its surface. Police do not need to collect fingerprints from weapons separately. It is sufficient to seize the weapon itself in order to analyse the fingerprint on it.

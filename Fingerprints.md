@@ -51,7 +51,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 
 ### Analysing fingerprints using the Fingerprint App
 1. Place an [`evidence_laptop`](TODO).
-2. Open the 🫆 fingerprint app.
+2. Open the 🫆 Fingerprint App.
 3. Have a item in your inventory that holds a fingerprint (`fingerprint_taken` or weapon with fingerprint on it).
 4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](TODO) are displayed. By selecting an item from the sidebar, you can apply changes to the crime scene, time of collection and additional information (this data is always pre-filled on evidences that you collect).
     If a database record exists for the fingerprint on the selected item, it is displayed on the lower half of the app and can be edited; otherwise, a new record can be created. The `fingerprint_scanner` can be helpful in registering player's fingerprints in the database for the first time.

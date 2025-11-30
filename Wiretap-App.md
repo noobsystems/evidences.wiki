@@ -113,7 +113,7 @@ The spy microphones can be discovered by criminals and destroyed using the targe
 <br>
 <br>
 
-### Latest actions
+### Latest actions and protocols
 All actions are logged and displayed on the right side of the program. On the one hand, this should prevent players from misusing the app's functions. In addition, by clicking on the action, you can view the protocol that the interceptor has written down.
 In the config, you can set whether and after what period of time the logs should be automatically deleted:
 ```lua

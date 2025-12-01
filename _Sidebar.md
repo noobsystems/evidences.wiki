@@ -3,9 +3,9 @@
         - [Leaving fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints#leaving-fingerprints)
         - [Analysing fingerprints using the Fingerprint App](https://github.com/noobsystems/evidences/wiki/Fingerprints#analysing-fingerprints-using-the-fingerprint-app)
         - [Fingerprint scanner](https://github.com/noobsystems/evidences/wiki/Fingerprints#fingerprint-scanner)
-    - Blood
-        - Leaving blood
-        - Analysing blood with the DNA App
+    - [Blood](https://github.com/noobsystems/evidences/wiki/Blood)
+        - [Leaving blood](https://github.com/noobsystems/evidences/wiki/Blood#leaving-blood)
+        - [Analysing blood using the DNA App](https://github.com/noobsystems/evidences/wiki/Blood#analysing-blood-using-the-dna-app)
     - Weapons
 - Evidence Laptops
     - Database App

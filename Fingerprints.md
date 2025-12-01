@@ -29,7 +29,7 @@ config.permissions = {
 ```
 
 <p align="center">
-    <img width="60%" height="auto" alt="fingerprint_at_vehicle_door" src="https://github.com/user-attachments/assets/f6e3bbe3-b222-4469-8f96-7277eb57952f" />
+    <img width="60%" height="auto" alt="fingerprint_at_vehicle_door" src="https://github.com/user-attachments/assets/8c12ef86-88a4-4ca9-84ca-dd808b8322c8" />
 </p>
 
 #### Fingerprints on weapons
@@ -37,7 +37,7 @@ Players leave fingerprints on **weapon items** when equipping them.
 Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint from its surface. Police do not need to collect fingerprints from weapons separately. It is sufficient to seize the weapon itself in order to analyse the fingerprint on it.
 
 <p align="center">
-    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/8a87f224-7572-4a7e-b65d-13f24765dcb2" />
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/3b256361-d209-43ba-90ea-0d428de33faa" />
 </p>
 
 <br>
@@ -60,5 +60,5 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 ### Fingerprint scanner
 A `fingerprint_scanner` can hold one fingerprint at a time. This requires a police officer to use the `fingerprint_scanner` item and the fingerprinted player to target the scanner in the officer's hand. Then, the `fingerprint_scanner` can be selected in the fingerprint app, and either a new database entry can be created, or an existing one can be viewed or edited.
 <p align="center">
-    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/9a387c96-a11d-40d6-9351-efd441cb3309" />
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/70483b07-3b97-454d-96b3-551335179346" />
 </p>

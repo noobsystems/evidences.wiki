@@ -38,7 +38,7 @@ The wirteap app allows you to intercept phone calls and radio communication betw
    ```
 
    <p align="center">
-       <img width="60%" height="auto" src="https://github.com/user-attachments/assets/eaed1d02-600b-4067-97d2-b96fb431ec38" />
+       <img width="60%" height="auto" src="https://github.com/user-attachments/assets/44cd0059-2c85-4b05-ae6e-39949a9c9c86" />
    </p>
 
 <br>
@@ -67,7 +67,7 @@ config.wiretap = {
 Clicking on a call starts the interception. You hear what the call participants are talking.
 
 <p align="center">
-    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/1ae2d634-c272-4456-86d8-084105e3df53" />
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/adc085ad-bf9a-4a86-8752-4666fcb4d3fe" />
 </p>
 
 <br>
@@ -83,7 +83,7 @@ Authorized players can enter a radio frequency in the lower-left corner of the a
 Spy microphones can be placed anywhere on the map. To do this, a player must use the `spy_microphone` item, select a location, and label the microphone. All spy microphones are displayed under this label in the wiretap app.
 
 <p align="center">
-    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/8b755d9d-06ff-4df5-ad69-1e15d059701e" />
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/772114d1-8c23-48e4-9df6-bf92eedd03ee" />
 </p>
 
 By clicking on the respective name, players with the required job and minimum grade can listen to everything that is said within a radius, specified in `config.lua` around the microphone:
@@ -107,7 +107,7 @@ config.wiretap = {
 The spy microphones can be discovered by criminals and destroyed using the target. Furthermore, the microphones disappear after each server restart.
 
 <p align="center">
-    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/22982a32-1f08-4d90-898e-d96f2c51ac33" />
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/61cd078b-3b3a-4008-bb59-8b1b67b7567b" />
 </p>
 
 <br>
@@ -128,5 +128,5 @@ config.wiretap = {
 ```
 
 <p align="center">
-    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/637846b9-d9bf-4ea2-b17c-abe3019776bf" />
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/f8190515-8b6c-43a0-ac80-ceecc5d7ceeb" />
 </p>

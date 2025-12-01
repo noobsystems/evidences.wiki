@@ -7,7 +7,7 @@
         - [Leaving blood](https://github.com/noobsystems/evidences/wiki/Blood#leaving-blood)
         - [Analysing blood using the DNA App](https://github.com/noobsystems/evidences/wiki/Blood#analysing-blood-using-the-dna-app)
     - [Weapon magazines](https://github.com/noobsystems/evidences/wiki/Weapon-magazines)
-- Evidence Laptops
+- [Evidence Laptops](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops)
     - Database App
     - [Wiretap App](https://github.com/noobsystems/evidences/wiki/Wiretap-App)
         - [Setup](https://github.com/noobsystems/evidences/wiki/Wiretap-App#setup)

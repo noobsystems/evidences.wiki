@@ -34,6 +34,3 @@ config.permissions = {
     ...
 }
 ```
-
-> [!TIP]
-> You can change the laptop's background image and app icons by replacing the png files at `html/dui/laptop/src/assets/`.

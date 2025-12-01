@@ -48,5 +48,5 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
     </p>
     Furthermore, the item can be labeled with a tag containing all the displayed data as you can see here:
     <p align="center">
-        <img width="338" height="231" src="https://github.com/user-attachments/assets/023dc450-0c7f-46d5-8fdc-7f3f6363c99f" />
+        <img width="327" height="214" src="https://github.com/user-attachments/assets/993e413a-8d6c-46a1-a317-a83811933422" />
     </p>

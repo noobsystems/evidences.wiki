@@ -12,22 +12,35 @@ exports.evidences:getDNA(playerId)
 <br>
 
 ### Create or delete evidences (and implement custom scenarios)
-Start by getting a `EvidenceHolder` object from the API:
+All api interactions are executed through a single entry point:
 ```lua
+-- Use this export to create or delete evidences on server side:
 ---@param evidenceType Evidence|string The class of the evidence or the name of that class (by default "FINGERPRINT", "BLOOD", "MAGAZINE")
 ---@param owner number|string The serverId of the related player or the owner of the evidence (fingerprint, dna key, weapon serial number)
-local evidenceHolder <const> = exports.evidences:get(evidenceType, owner)
-```
-Those objects represet **a player's fingerprint** or **a player's DNA** or **a weapon's serial number** and provide the necessary functions to bind the respective **fingerprint** or **DNA** or **serial number** to an entity, vehicle seat, vehicle door, player, item or a specific location.
+---@param fun string The name of the function you want to execute (You can see all available functions below)
+---@param ... any The arguments passed to this function
+exports.evidences:syncEvidence(evidenceType, owner, fun, ...)
 
+-- On client side you can trigger this event to create or delete evidences:
+TriggerServerEvent("evidences:syncEvidence", evidenceType, owner, fun, ...)
+```
+
+Look at here for some usage examples:
+- [Create blood on ground if a player takes damage (client side)](https://github.com/noobsystems/evidences/blob/main/client/evidences/registry/blood.lua#L55-L56)
+- [Create a fingerprint at a vehicle door when a player opens/closes it (client side)](https://github.com/noobsystems/evidences/blob/main/client/evidences/registry/fingerprint.lua#L25-L26)
+- Remove a magazine from a vehicle's front driver and passenger seat (server side):
+  ```lua
+  local serial <const> = weapon.metadata.serial
+  exports.evidences:syncEvidence("MAGAZINE", serial, "removeFromVehicleSeats", vehicle, { -1, 0 })
+  ```
 
 #### Bind the evidence to an entity
 You can bind the evidence to an entity. It can be destroyed or collected by targetting the entity. While destroying the evidence triggers the `removeFromEntity()` function, collecting the evidence also transfers it to an item created for that purpose.
 ```lua
 ---@param entity number The netId of the entity the evidence should be bound to
 ---@param metadata? table
-evidenceHolder:atEntity(entity, metadata)
-evidenceHolder:removeFromEntity(entity)
+exports.evidences:syncEvidence(evidenceType, owner, "atEntity", entity, metadata)
+exports.evidences:syncEvidence(evidenceType, owner, "removeFromEntity", entity)
 ```
 
 #### Bind the evidence to a vehicle seat
@@ -36,8 +49,8 @@ You can bind the evidence to a seat of a vehicle. Targetting the evidence requir
 ---@param vehicle number The netId of the vehicle the evidence should be bound to
 ---@param seatId number The id of the seat (look at https://docs.fivem.net/natives/?_0x22AC59A870E6A669 for a list of seat indices)
 ---@param metadata? table
-evidenceHolder:atVehicleSeat(vehicle, seatId, metadata)
-evidenceHolder:removeFromVehicleSeats(vehicle, seatIds)
+exports.evidences:syncEvidence(evidenceType, owner, "atVehicleSeat", vehicle, seatId, metadata)
+exports.evidences:syncEvidence(evidenceType, owner, "removeFromVehicleSeats", vehicle, seatIds)
 ```
 
 #### Bind the evidence to a vehicle door
@@ -46,8 +59,8 @@ You can bind the evidence to a door of a vehicle. If `0 < vehicle door count ≤
 ---@param vehicle number The netId of the vehicle the evidence should be bound to
 ---@param doorId number The id of the door (look at https://docs.fivem.net/natives/?_0x93D9BD300D7789E5 for a list of door indices)
 ---@param metadata? table
-evidenceHolder:atVehicleDoor(vehicle, doorId, metadata)
-evidenceHolder:removeFromVehicleDoors(vehicle, doorIds)
+exports.evidences:syncEvidence(evidenceType, owner, "atVehicleDoor", vehicle, doorId, metadata)
+exports.evidences:syncEvidence(evidenceType, owner, "removeFromVehicleDoors", vehicle, doorIds)
 ```
 
 #### Bind the evidence to a player
@@ -55,8 +68,8 @@ Binds the evidence to a player. It can be destroyed or collected by targetting t
 ```lua
 ---@param playerId number The serverId of the player the evidence should be bound to
 ---@param metadata? table
-evidenceHolder:atPlayer(playerId, metadata)
-evidenceHolder:removeFromPlayer(playerId)
+exports.evidences:syncEvidence(evidenceType, owner, "atPlayer", playerId, metadata)
+exports.evidences:syncEvidence(evidenceType, owner, "removeFromPlayer", playerId)
 ```
 
 #### Bind the evidence to the ground
@@ -64,8 +77,8 @@ You can create an collectable evidence at specific coords. While destroying the 
 ```lua
 ---@param coords vector3 The coords of for that evidence
 ---@param metadata? table
-evidenceHolder:atCoords(coords, metadata)
-evidenceHolder:removeFromCoords(coords)
+exports.evidences:syncEvidence(evidenceType, owner, "atCoords", coords, metadata)
+exports.evidences:syncEvidence(evidenceType, owner, "removeFromCoords", coords)
 ```
 
 #### Bind the evidence to an item
@@ -74,11 +87,11 @@ You can bind the evidence to an item. Items can hold only one evidence of each t
 ---@param inventory table|string|number The inventory of the item holding the evidence (cf. https://coxdocs.dev/ox_inventory/Functions/Server#additem)
 ---@param slot number The slot of the item in the inventory
 ---@param data? table
-evidenceHolder:atItem(inventory, slot, data)
-evidenceHolder:atLastUsedItemOf(playerId, data) -- Binds the evidence to the last item a player used
-evidenceHolder:atWeaponOf(attacker, data) -- Binds the evidence to the current weapon of a player
+exports.evidences:syncEvidence(evidenceType, owner, "atItem", inventory, slot, data)
+exports.evidences:syncEvidence(evidenceType, owner, "atLastUsedItemOf", playerId, data) -- Binds the evidence to the last item a player used
+exports.evidences:syncEvidence(evidenceType, owner, "atWeaponOf", attacker, data) -- Binds the evidence to the current weapon of a player
 
-evidenceHolder:removeFromItem(inventory, slot)
+exports.evidences:syncEvidence(evidenceType, owner, "removeFromItem", inventory, slot)
 ```
 
 <br>

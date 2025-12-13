@@ -1,4 +1,4 @@
-### Get a player's biometric data
+### Get a player's biometric data (server-only)
 Fingerprints are uniquely generated strings for each player that look like "CBFEE5589A51C081". The API function returns this fingerprint string and generates a new one if the player does not already have one.
 ```lua
 exports.evidences:getFingerprint(playerId)

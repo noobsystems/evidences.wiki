@@ -17,7 +17,7 @@
         - [Latest actions and protocols](https://github.com/noobsystems/evidences/wiki/Wiretap-App#latest-actions-and-protocols)
 - [Evidence Boxes](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes)
 - [Implementing other frameworks](https://github.com/noobsystems/evidences/wiki/Implementing-other-frameworks)
-- [Using the built-in API (server-only)](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API-(server%E2%80%90only))
+- [Using the built-in API](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API-(server%E2%80%90only))
     - [Get a player's biometric data](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API-(server%E2%80%90only)#get-a-players-biometric-data)
     - [Create or delete evidences](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API-(server%E2%80%90only)#create-or-delete-evidences-and-implement-custom-scenarios)
     - [Create your own evidence type](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API-(server%E2%80%90only)#create-your-own-evidence-type)

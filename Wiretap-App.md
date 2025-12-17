@@ -45,12 +45,12 @@ The wirteap app allows you to intercept phone calls and radio communication betw
 <br>
 
 ### Intercepting phone calls
-If you have one of the configured jobs and your grade in that job meets or exceeds the minimum required, you see all currently active calls in the phone calls section. The list shows the names of the participants in the call. In the config, you can also set the system to display their phone numbers instead (does currently only work if you use `roadphone` or `npwd`):
+If you have one of the configured jobs and your grade in that job meets or exceeds the minimum required, you see all currently active calls in the phone calls section. The list shows the names of the participants in the call. In the config, you can also set the system to display their phone numbers instead (does currently only work if you use `roadphone`, `npwd` or `lb-phone`):
 ```lua
 config.wiretap = {
     ...,
     calls = {
-        -- If you have npwd or roadphone installed on your server you can choose between phone numbers or player names
+        -- If you have npwd, roadphone or lb-phone installed on your server you can choose between phone numbers or player names
         displayPhoneNumbers = false,
         
         -- Allowed jobs and their minimum grades required to intercept phone calls.

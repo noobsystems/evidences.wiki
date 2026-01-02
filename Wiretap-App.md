@@ -70,6 +70,12 @@ Clicking on a call starts the interception. You hear what the call participants 
     <img width="60%" height="auto" src="https://github.com/user-attachments/assets/adc085ad-bf9a-4a86-8752-4666fcb4d3fe" />
 </p>
 
+You can also set up notifications whenever a specific person joins a phone call. To do this, simply click on the bell icon in the phone calls section and then, depending on what is configured in `config.lua` (see above), enter the phone number or full name of that person:
+
+<p align="center">
+    <img width="60%" height="auto" src="https://github.com/user-attachments/assets/bbb86fc6-8d67-4b01-b363-cf9270a5b186" />
+</p>
+
 <br>
 <br>
 

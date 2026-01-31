@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This app is going to be removed with the next update!
+
 The 📁 Database App allows you to view, edit and delete all database entries that are associated to a fingerprint or DNA:
 
 <p align="center">

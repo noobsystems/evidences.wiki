@@ -45,7 +45,8 @@ The wirteap app allows you to intercept phone calls and radio communication betw
 <br>
 
 ### Intercepting phone calls
-If you have one of the configured jobs and your grade in that job meets or exceeds the minimum required, you see all currently active calls in the phone calls section. The list shows the names of the participants in the call. In the config, you can also set the system to display their phone numbers instead (does currently only work if you use `roadphone`, `npwd`, `lb-phone` or `yphone`):
+If you have one of the configured jobs and your grade in that job meets or exceeds the minimum required, you see all currently active calls in the phone calls section. The list shows the names of the participants in the call. In the config, you can also set the system to display their phone numbers instead (does currently only work if you use `roadphone`, `npwd`, `lb-phone` or `yphone`) as seen below.
+Please note that we were unable to test `roadphone`, `lb-phone`, and `yphone` integration because we do not own these resources.
 ```lua
 config.wiretap = {
     ...,

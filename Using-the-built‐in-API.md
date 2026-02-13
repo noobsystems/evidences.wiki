@@ -126,3 +126,14 @@ You can even create your own evidence type, although this requires a little more
     9     }
     ```
 6.  Finally, you have to register your evidence_type at `/common/evidence_types.lua`. There you can choose messages, conditions for collecting and destroying evidences and decide how your evidence should be visualized when created "atCoords".
+
+
+<br>
+<br>
+
+### Listen to analysation of an evidence item (server)
+```lua
+AddEventHandler("evidences:evidenceItemAnalysed", function(playerId, item)
+    -- do something
+end)
+```

@@ -10,7 +10,6 @@
 - [Evidence Laptops](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops)
     - soon: [Citizens App](https://github.com/noobsystems/evidences/wiki/Citizens-App)
     - soon: [Firearms Registry App](https://github.com/noobsystems/evidences/wiki/Firearms-Registry-App)
-    - pending removal: [Database App](https://github.com/noobsystems/evidences/wiki/Database-App)
     - [Wiretap App](https://github.com/noobsystems/evidences/wiki/Wiretap-App)
         - [Setup](https://github.com/noobsystems/evidences/wiki/Wiretap-App#setup)
         - [Intercepting phone calls](https://github.com/noobsystems/evidences/wiki/Wiretap-App#intercepting-phone-calls)

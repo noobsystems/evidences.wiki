@@ -26,7 +26,7 @@ If anything is still unclear after reading through the wiki, you can always reac
 
 - [GitHub Discussions](https://github.com/noobsystems/evidences/discussions)
 
-- [Discord Server](discord.gg/nyeWDqTFrB)
+- [Discord Server](https://discord.gg/nyeWDqTFrB)
 
 We’re happy to help!
 

@@ -12,7 +12,6 @@ Whether you are a server owner, developer, or administrator, this documentation 
 
 ## What You’ll Find in This Wiki
 
-- Installation guide  
 - Configuration explanations  
 - Evidence types and how they work  
 - Laptop features and usage  

@@ -40,15 +40,10 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
 1. Place an [`evidence_laptop`](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops).
 2. Open the **🧬 DNA Analysis App**.
 3. Have an item in your inventory that holds DNA (`collected_blood`, a weapon with blood on it or `collected_saliva`).
-4. On the left side of the app, all those items in your inventory and in a [`evidence_box`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, you can apply changes to the crime scene, time of collection and additional information (this data is always pre-filled on evidences that you collect).
-    If a database record exists for the DNA extracted from the blood on the selected item, it is displayed on the lower half of the app and can be edited; otherwise, a new record can be created. 
-    <p align="center">
-        <img width="60%" height="auto" src="https://github.com/user-attachments/assets/05b1bb26-7877-480d-a900-14d4de9dc84e" />
-    </p>
-    Furthermore, the item can be labeled with a tag containing all the displayed data as you can see here:
-    <p align="center">
-        <img width="327" height="214" src="https://github.com/user-attachments/assets/993e413a-8d6c-46a1-a317-a83811933422" />
-    </p>
+4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, the corresponding information will be displayed on the right side. In the upper section, you can see detailed information about the evidence (crime scene, time of collection). You also have the option to add additional notes if needed. In the lower section, you can analyze the item. After a short processing time, the app will either display the identified person from the citizen app or show an error message if no match was found. DNA assignments to a person are managed through the Citizen App. See more [here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).
+<p align="center">
+   <img width="60%" height="auto" src="https://github.com/user-attachments/assets/05b1bb26-7877-480d-a900-14d4de9dc84e" />
+</p>
 
 <br>
 

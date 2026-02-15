@@ -36,7 +36,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
 
 <br>
 
-### Taking saliva from a player
+### Taking and linking saliva from a player
 
 <br>
 

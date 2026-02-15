@@ -41,7 +41,6 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 </p>
 
 <br>
-<br>
 
 ### Analysing fingerprints using the Fingerprint App
 1. Place an [`evidence_laptop`](TODO).

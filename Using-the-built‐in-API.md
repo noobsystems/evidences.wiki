@@ -23,7 +23,7 @@ end)
 All api interactions are executed through a single entry point:
 ```lua
 -- Use this export to create or delete evidences on server side:
----@param evidenceType Evidence|string The class of the evidence or the name of that class (by default "FINGERPRINT", "BLOOD", "MAGAZINE")
+---@param evidenceType Evidence|string The class of the evidence or the name of that class (by default "fingerprint", "blood", "saliva", "magazine")
 ---@param owner number|string The serverId of the related player or the owner of the evidence (fingerprint, dna key, weapon serial number)
 ---@param fun string The name of the function you want to execute (You can see all available functions below)
 ---@param ... any The arguments passed to this function
@@ -39,7 +39,7 @@ Look at here for some usage examples:
 - Remove a magazine from a vehicle's front driver and passenger seat (server side):
   ```lua
   local serial <const> = weapon.metadata.serial
-  exports.evidences:syncEvidence("MAGAZINE", serial, "removeFromVehicleSeats", vehicle, { -1, 0 })
+  exports.evidences:syncEvidence("magazine", serial, "removeFromVehicleSeats", vehicle, { -1, 0 })
   ```
 
 #### Bind the evidence to an entity
@@ -90,7 +90,7 @@ exports.evidences:syncEvidence(evidenceType, owner, "removeFromCoords", coords)
 ```
 
 #### Bind the evidence to an item
-You can bind the evidence to an item. Items can hold only one evidence of each type at a time. The currently stored evidence of this type on the item is overwritten. **Items holding evidences are listet in the DNA and fingerprint app on the evidence laptop.** Items holding magazine type evidences are labeled with some of the given data.
+You can bind the evidence to an item. Items can hold only one evidence of each type at a time. The currently stored evidence of this type on the item is overwritten. **Items holding evidences are listet in the DNA and Fingerprint Analysis App on the evidence laptop.** Items holding magazine type evidences are labeled with some of the given data.
 ```lua
 ---@param inventory table|string|number The inventory of the item holding the evidence (cf. https://coxdocs.dev/ox_inventory/Functions/Server#additem)
 ---@param slot number The slot of the item in the inventory
@@ -113,23 +113,24 @@ You can even create your own evidence type, although this requires a little more
     -- or server/evidences/classes/dna/dna if this evidence type is based on DNA
     local parentClass <const> = require "path to the parent class"
 
-    local EVIDENCE_TYPE = lib.class("EVIDENCE_TYPE", parentClass)
+    local evidenceType = lib.class("EVIDENCE_TYPE", parentClass)
+    evidenceType.superClassName = "EVIDENCE_TYPE" -- or "DNA"
     
-    function EVIDENCE_TYPE:constructor(owner)
+    function evidenceType:constructor(owner)
         self:super(owner)
     end
     
-    EVIDENCE_TYPE.superClassName = "EVIDENCE_TYPE" -- or "DNA"
-    return EVIDENCE_TYPE
+    return evidenceType
     ```
 5. Navigate to `server/evidences/api.lua`. Add your newly created file to this list:
     ```lua
-    5     api.evidenceTypes = {
-    6         FINGERPRINT = require "server.evidences.classes.fingerprint",
-    7         BLOOD = require "server.evidences.classes.dna.blood",
-    8         MAGAZINE = require "server.evidences.classes.magazine",
+    7     api.evidenceTypes = {
+    8         fingerprint= require "server.evidences.classes.fingerprint",
+    9         blood= require "server.evidences.classes.dna.blood",
+    10        saliva = require "server.evidences.classes.dna.saliva",
+    11        magazine = require "server.evidences.classes.magazine",
               -- register your new evidence type here, e.g.
-              -- EVIDENCE_TYPE = require "server.evidence.classes.(dna.)evidence_type"
-    9     }
+              -- eivdenceType = require "server.evidence.classes.(dna.)evidence_type"
+    12    }
     ```
 6.  Finally, you have to register your evidence_type at `/common/evidence_types.lua`. There you can choose messages, conditions for collecting and destroying evidences and decide how your evidence should be visualized when created "atCoords".

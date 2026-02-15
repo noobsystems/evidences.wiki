@@ -48,7 +48,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 3. Have an item in your inventory that holds a fingerprint (`collected_fingerprint` or weapon with fingerprint on it).
 4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, the corresponding information will be displayed on the right side. In the upper section, you can see detailed information about the evidence (crime scene, time of collection). You also have the option to add additional notes if needed. In the lower section, you can analyze the item. After a short processing time, the app will either display the identified person from the citizen app or show an error message if no match was found. Fingerprint assignments to a person are managed through the Citizen App. See more [here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).
 <p align="center">
-  <img width="80%" height="auto" src="https://github.com/user-attachments/assets/ab1631fd-3306-4ab6-a3fa-2b0d15a16d5d" />
+    <img width="80%" height="auto" src="https://github.com/user-attachments/assets/ab1631fd-3306-4ab6-a3fa-2b0d15a16d5d" />
 </p>
 
 <br>
@@ -56,4 +56,9 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 ### Taking and linking fingerprints to a player
 If you want to collect a player’s fingerprints — either to register them in the system or to identify someone who has lost their ID card — you can target the person using your interaction eye while carrying a `forensic_kit`. The targeted player will then receive an option to either accept or decline providing their fingerprints. If the person is cuffed or dead, you can take their fingerprints without their consent.
 
-Once the fingerprints are collected (either by consent or by force), you will receive an item. This item can be analyzed in the Fingerprint App or used to link the fingerprints to a person in the Citizen App. You can find more information about this process [[here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen)](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).
+<p align="center">
+    <img width="30%" height="auto" src="https://github.com/user-attachments/assets/b1d95d87-4ce5-4f88-825d-5222b8a09ac4" />
+    <img width="30%" height="auto" src="https://github.com/user-attachments/assets/bfe135a0-456a-466c-9b6c-ea276069b894" />
+</p>
+
+Once the fingerprints are collected (either by consent or by force), you will receive an `collected_fingerprint` item. This item can be analyzed in the Fingerprint App or used to link the fingerprints to a person in the Citizen App. You can find more information about the linking process [here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).

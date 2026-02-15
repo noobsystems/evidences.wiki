@@ -54,3 +54,6 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 <br>
 
 ### Taking and linking fingerprints to a player
+If you want to collect a player’s fingerprints — either to register them in the system or to identify someone who has lost their ID card — you can target the person using your interaction eye while carrying a `forensic_kit`. The targeted player will then receive an option to either accept or decline providing their fingerprints. If the person is cuffed or dead, you can take their fingerprints without their consent.
+
+Once the fingerprints are collected (either by consent or by force), you will receive an item. This item can be analyzed in the Fingerprint App or used to link the fingerprints to a person in the Citizen App. You can find more information about this process [[here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen)](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).

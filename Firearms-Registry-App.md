@@ -1,4 +1,4 @@
-## Coming Soon
+### Coming Soon
 
 This section of the documentation is currently under construction.
 

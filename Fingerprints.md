@@ -48,7 +48,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 3. Have an item in your inventory that holds a fingerprint (`collected_fingerprint` or weapon with fingerprint on it).
 4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, the corresponding information will be displayed on the right side. In the upper section, you can see detailed information about the evidence (crime scene, time of collection). You also have the option to add additional notes if needed. In the lower section, you can analyze the item. After a short processing time, the app will either display the identified person from the citizen app or show an error message if no match was found. Fingerprint assignments to a person are managed through the Citizen App. See more [here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).
 <p align="center">
-  <img width="80%" height="auto" src="https://github.com/noobsystems/evidences/raw/main/.github/assets/fingerprint_app.gif" />
+  <img width="80%" height="auto" src="https://github.com/user-attachments/assets/ab1631fd-3306-4ab6-a3fa-2b0d15a16d5d" />
 </p>
 
 <br>

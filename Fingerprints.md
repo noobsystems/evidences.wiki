@@ -42,7 +42,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 
 <br>
 
-### Taking fingerprints from a player
+### Taking and linking fingerprints to a player
 
 <br>
 

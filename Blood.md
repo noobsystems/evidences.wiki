@@ -35,7 +35,6 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
 </p>
 
 <br>
-<br>
 
 ### Analysing blood using the DNA App
 1. Place an [`evidence_laptop`](TODO).

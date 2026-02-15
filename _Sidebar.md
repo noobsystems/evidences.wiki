@@ -2,7 +2,6 @@
     - [Fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints)
         - [Leaving fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints#leaving-fingerprints)
         - [Analysing fingerprints using the **Fingerprint Analysis App**](https://github.com/noobsystems/evidences/wiki/Fingerprints#analysing-fingerprints-using-the-fingerprint-app)
-        - [Fingerprint scanner](https://github.com/noobsystems/evidences/wiki/Fingerprints#fingerprint-scanner)
     - [Blood](https://github.com/noobsystems/evidences/wiki/Blood)
         - [Leaving blood](https://github.com/noobsystems/evidences/wiki/Blood#leaving-blood)
         - [Analysing blood using the **DNA Analysis App**](https://github.com/noobsystems/evidences/wiki/Blood#analysing-blood-using-the-dna-app)

@@ -42,6 +42,41 @@ You can implement other frameworks or your own system easily:
        local fullName = "John Doe"
        return fullName or "undefined"
    end
+
+   function framework.getCitizens(searchText, limit, offset)
+      local pattern <const> = "%" .. searchText:gsub("\\", "\\\\"):gsub("%%", "\\%%"):gsub("_", "\\_") .. "%"
+
+      -- Adapt the query to your framework
+      -- Important: each citizen in the returned array needs an identifier, fullName, birthdate and gender
+      return database.query(
+         [[
+            SELECT
+               identifier,
+               fullName,
+               birthdate,
+               gender
+            FROM characters
+            WHERE fullName LIKE ?
+            LIMIT ? OFFSET ?
+         ]],
+         pattern, limit, offset
+      )
+   end
+
+   function framework.getCitizen(identifier)
+      return database.selectFirstRow(
+         [[
+            SELECT
+               charId AS identifier,
+               fullName,
+               birthdate,
+               gender
+            FROM characters
+            WHERE charId = ?
+         ]],
+         identifier
+      )
+   end
    
    return framework
    ```

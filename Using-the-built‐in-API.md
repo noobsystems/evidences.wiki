@@ -9,7 +9,6 @@ exports.evidences:getDNA(playerId)
 ```
 
 <br>
-<br>
 
 ### Listen to analysation of an evidence item (server-only)
 ```lua
@@ -18,7 +17,6 @@ AddEventHandler("evidences:evidenceItemAnalysed", function(playerId, item)
 end)
 ```
 
-<br>
 <br>
 
 ### Create or delete evidences (and implement custom scenarios)
@@ -104,7 +102,6 @@ exports.evidences:syncEvidence(evidenceType, owner, "atWeaponOf", attacker, data
 exports.evidences:syncEvidence(evidenceType, owner, "removeFromItem", inventory, slot)
 ```
 
-<br>
 <br>
 
 ### Create your own evidence type

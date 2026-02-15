@@ -42,6 +42,10 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 
 <br>
 
+### Taking fingerprints from a player
+
+<br>
+
 ### Analysing fingerprints using the Fingerprint App
 1. Place an [`evidence_laptop`](TODO).
 2. Open the 🫆 Fingerprint Analysis App.

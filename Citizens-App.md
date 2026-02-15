@@ -8,3 +8,5 @@ Depending on whether you have set sync enabled in `config.lua`, all citizens wil
     <img width="45%" height="auto" src="https://github.com/user-attachments/assets/c4117e48-5035-474d-9609-5bac05a527c6" />
 </p>
 
+<img width="901" height="575" src="https://github.com/user-attachments/assets/bcba0ac7-ad98-4f01-ac8f-1aac05220a9c" />
+<img width="1012" height="630" src="https://github.com/user-attachments/assets/1de546e4-c044-40b9-82ae-3b11250ab443" />

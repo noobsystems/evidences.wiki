@@ -36,6 +36,10 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
 
 <br>
 
+### Taking saliva from a player
+
+<br>
+
 ### Analysing blood using the DNA App
 1. Place an [`evidence_laptop`](TODO).
 2. Open the 🧬 DNA App.

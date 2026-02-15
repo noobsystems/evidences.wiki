@@ -42,13 +42,9 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
 
 <br>
 
-### Taking and linking fingerprints to a player
-
-<br>
-
-### Analysing fingerprints using the Fingerprint App
-1. Place an [`evidence_laptop`](TODO).
-2. Open the 🫆 Fingerprint Analysis App.
+### Analysing fingerprints
+1. Place an [`evidence_laptop`](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops).
+2. Open the **🫆 Fingerprint Analysis App.**
 3. Have an item in your inventory that holds a fingerprint (`collected_fingerprint` or weapon with fingerprint on it).
 4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, you can add additional information.
     If a database record exists for the fingerprint on the selected item, it is displayed on the lower half of the app and can be edited; otherwise, a new record can be created. The `fingerprint_scanner` can be helpful in registering player's fingerprints in the database for the first time.
@@ -56,3 +52,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the fingerprint f
     <p align="center">
         <img width="80%" height="auto" src="https://github.com/noobsystems/evidences/raw/main/.github/assets/fingerprint_app.gif" />
     </p>
+
+<br>
+
+### Taking and linking fingerprints to a player

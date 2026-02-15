@@ -42,7 +42,7 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
 3. Have an item in your inventory that holds DNA (`collected_blood`, a weapon with blood on it or `collected_saliva`).
 4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, the corresponding information will be displayed on the right side. In the upper section, you can see detailed information about the evidence (crime scene, time of collection). You also have the option to add additional notes if needed. In the lower section, you can analyze the item. After a short processing time, the app will either display the identified person from the citizen app or show an error message if no match was found. DNA assignments to a person are managed through the Citizen App. See more [here](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen).
 <p align="center">
-   <img width="60%" height="auto" src="https://github.com/user-attachments/assets/05b1bb26-7877-480d-a900-14d4de9dc84e" />
+   <img width="60%" height="auto" src="https://github.com/user-attachments/assets/5a680cc6-a1b9-4c50-b803-277767b6ac9b" />
 </p>
 
 <br>

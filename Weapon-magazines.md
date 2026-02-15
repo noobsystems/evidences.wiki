@@ -33,5 +33,5 @@ Permitted players (as defined in `config.lua`) may collect the magazine in case 
 A collected `baggy_magazine` doesn't need to be analyzed as the serial number and name of the associated weapon will be attached to its description:
 
 <p align="center">
-    <img width="325" height="201" src="https://github.com/user-attachments/assets/295dca5f-4ca5-4549-b36b-025021f8b3d3" />
+    <img width="299" height="188" alt="grafik" src="https://github.com/user-attachments/assets/3c24f289-300f-43e3-bb22-cbdda7a9273e" />
 </p>

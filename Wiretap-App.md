@@ -1,5 +1,6 @@
 The wirteap app allows you to intercept phone calls and radio communication between other players. Moreover, you can listen to spy microphones. While observing, cops can write a protocol. Every taken action and the corresponging protocol are getting logged so everyone can check if an action was taken and if it was justified.
 
+<br>
 
 ### Setup
 
@@ -42,7 +43,6 @@ The wirteap app allows you to intercept phone calls and radio communication betw
    </p>
 
 <br>
-<br>
 
 ### Intercepting phone calls
 If you have one of the configured jobs and your grade in that job meets or exceeds the minimum required, you see all currently active calls in the phone calls section. The list shows the names of the participants in the call. In the config, you can also set the system to display their phone numbers instead (does currently only work if you use `roadphone`, `npwd`, `lb-phone` or `yphone`) as seen below.
@@ -78,12 +78,10 @@ You can also set up notifications whenever a specific person joins a phone call.
 </p>
 
 <br>
-<br>
 
 ### Intercepting radio channels 
 Authorized players can enter a radio frequency in the lower-left corner of the app to listen in discreetly. A protocol can also be created here to make it easier to recall what was said later on.
 
-<br>
 <br>
 
 ### Spy microphones
@@ -117,7 +115,6 @@ The spy microphones can be discovered by criminals and destroyed using the targe
     <img width="60%" height="auto" src="https://github.com/user-attachments/assets/61cd078b-3b3a-4008-bb59-8b1b67b7567b" />
 </p>
 
-<br>
 <br>
 
 ### Latest actions and protocols

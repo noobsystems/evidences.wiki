@@ -2,7 +2,7 @@
     - [Fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints)
         - [Leaving fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints#leaving-fingerprints)
         - [Analysing fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints#analysing-fingerprints)
-        - [Taking and linking fingerprints to a player](https://github.com/noobsystems/evidences/wiki/Fingerprints#taking-fingerprints-from-a-player)
+        - [Taking and linking fingerprints to a player](https://github.com/noobsystems/evidences/wiki/Fingerprints#taking-and-linking-fingerprints-to-a-player)
     - [DNA](https://github.com/noobsystems/evidences/wiki/Blood)
         - [Leaving blood](https://github.com/noobsystems/evidences/wiki/Blood#leaving-blood)
         - [Analysing blood and saliva](https://github.com/noobsystems/evidences/wiki/Blood#analysing-blood-and-saliva)

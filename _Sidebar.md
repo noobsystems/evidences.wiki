@@ -1,11 +1,11 @@
 - Working with evidences
     - [Fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints)
         - [Leaving fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints#leaving-fingerprints)
-        - [Analysing fingerprints using](https://github.com/noobsystems/evidences/wiki/Fingerprints#analysing-fingerprints-using-the-fingerprint-app)
+        - [Analysing fingerprints](https://github.com/noobsystems/evidences/wiki/Fingerprints#analysing-fingerprints-using-the-fingerprint-app)
         - [Taking and linking fingerprints to a player](https://github.com/noobsystems/evidences/wiki/Fingerprints#taking-fingerprints-from-a-player)
     - [DNA](https://github.com/noobsystems/evidences/wiki/Blood)
         - [Leaving blood](https://github.com/noobsystems/evidences/wiki/Blood#leaving-blood)
-        - [Analysing blood and saliva](https://github.com/noobsystems/evidences/wiki/Blood#analysing-blood-using-the-dna-app)
+        - [Analysing blood and saliva](https://github.com/noobsystems/evidences/wiki/Blood#analysing-blood-and-saliva)
         - [Taking and linking saliva from a player](https://github.com/noobsystems/evidences/wiki/Blood#taking-and-linking-saliva-from-a-player)
     - [Weapon magazines](https://github.com/noobsystems/evidences/wiki/Weapon-magazines)
 - [Evidence Laptops](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops)

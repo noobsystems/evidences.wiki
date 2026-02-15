@@ -4,7 +4,7 @@ The item `fingerprint_scanner` allows you to check whether a player is registere
 - If no match is found: The person holding the scanner will be notified that no entry exists in the database for the scanned player's fingerprint.
 
 > [!NOTE]
-> This item is only for checking existing fingerprints. It cannot be used to register new fingerprints. To register a new fingerprint, see [here](https://github.com/noobsystems/evidences/wiki/Fingerprints#taking-fingerprints-from-a-player).
+> This item is only for checking existing fingerprints. It cannot be used to register new fingerprints. To register a new fingerprint, see [here](https://github.com/noobsystems/evidences/wiki/Fingerprints#taking-and-linking-fingerprints-to-a-player).
 
 <p align="center">
     <img width="60%" height="auto" src="https://github.com/user-attachments/assets/70483b07-3b97-454d-96b3-551335179346" />

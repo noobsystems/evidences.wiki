@@ -17,6 +17,7 @@
         - [Listening to spy microphones](https://github.com/noobsystems/evidences/wiki/Wiretap-App#spy-microphones)
         - [Latest actions and protocols](https://github.com/noobsystems/evidences/wiki/Wiretap-App#latest-actions-and-protocols)
 - [Evidence Boxes](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes)
+- [Fingerprint Scanner](https://github.com/noobsystems/evidences/wiki/Fingerprint-Scanner)
 - [Implementing other frameworks](https://github.com/noobsystems/evidences/wiki/Implementing-other-frameworks)
 - [Using the built-in API](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API)
     - [Get a player's biometric data](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API#get-a-players-biometric-data-server-only)

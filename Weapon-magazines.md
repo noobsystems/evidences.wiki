@@ -27,7 +27,6 @@ Permitted players (as defined in `config.lua`) may collect the magazine in case 
 </p>
 
 <br>
-<br>
 
 ### Analysing magazines
 A collected `baggy_magazine` doesn't need to be analyzed as the serial number and name of the associated weapon will be attached to its description:

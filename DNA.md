@@ -50,6 +50,9 @@ Using `hydrogen_peroxide` while the weapon is equipped removes the blood from it
 ### Taking and linking saliva from a player
 If you want to collect a player’s DNA — either to register them in the system or to identify someone who has lost their ID card — you can target the person using your interaction eye while carrying a `forensic_kit`. The targeted player will then receive an option to either accept or decline providing their DNA. If the person is cuffed or dead, you can take their DNA without their consent.
 
+> [!NOTE]
+> The implementation and the checks for whether a player is dead or cuffed depend on the framework or police script you are using. You can adjust both checks in the `config.lua` by modifying them to use your own exports. If something is not working correctly, please make sure to review and adapt these configuration settings accordingly.
+
 <p align="center">
     <img width="30%" height="auto" src="https://github.com/user-attachments/assets/82423e03-beb3-4b38-b3f3-74c66eb011d3" />
     <img width="30%" height="auto" src="https://github.com/user-attachments/assets/a460a8ca-85b5-40e0-a116-bc2197a77f9f" />

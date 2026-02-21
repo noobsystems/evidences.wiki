@@ -43,6 +43,17 @@ You can implement other frameworks or your own system easily:
        return fullName or "undefined"
    end
 
+   --- Returns the player's grade within their current job
+   ---@param job string The name of the job (e.g. "police")
+   ---@param playerId number The id of the player to execute the permission check for
+   ---@return number The player's grade of the job
+   function framework.getGrade(job, playerId)
+      -- check if the player has the given job and return their grade in that job
+      -- return nil if the player doesn't have the job
+      local grade = 0
+      return grade
+   end
+
    function framework.getCitizens(searchText, limit, offset)
       local pattern <const> = "%" .. searchText:gsub("\\", "\\\\"):gsub("%%", "\\%%"):gsub("_", "\\_") .. "%"
 

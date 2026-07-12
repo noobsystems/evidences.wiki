@@ -26,4 +26,6 @@ Players drop casings into the footwell of their current vehicle's seat. By targe
     <img width="60%" height="auto" src="https://github.com/user-attachments/assets/23f01843-9dfd-40ec-b741-c4887311c0c2" />
 </p>
 
+<br>
+
 ### Analysing bullet casings

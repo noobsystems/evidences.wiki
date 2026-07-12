@@ -1,6 +1,6 @@
 ### Leaving bullet casings
 
-### Casings on ground
+### Bullet casings on ground
 When firering aweapon, players drop bullet casings on the ground. 
 By targetting the casing, players can remove it.
 Permitted players (as defined in `config.lua`) may collect them from the ground in case they have a `forensic_kit` item with them. They receive a `collected_casing` item.
@@ -26,4 +26,4 @@ Players drop casings into the footwell of their current vehicle's seat. By targe
     <img width="60%" height="auto" src="https://github.com/user-attachments/assets/23f01843-9dfd-40ec-b741-c4887311c0c2" />
 </p>
 
-### Analysing casings
+### Analysing bullet casings

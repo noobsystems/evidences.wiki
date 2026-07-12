@@ -22,6 +22,7 @@
         - [Listening to spy microphones](https://github.com/noobsystems/evidences/wiki/Wiretap-App#spy-microphones)
         - [Latest actions and protocols](https://github.com/noobsystems/evidences/wiki/Wiretap-App#latest-actions-and-protocols)
     - [Firearms Registry App](https://github.com/noobsystems/evidences/wiki/Firearms-Registry-App)
+        - [Registering a firearm](https://github.com/noobsystems/evidences/wiki/Firearms-Registry-App#registering-a-firearm)
 - [Evidence Boxes](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes)
 - [Fingerprint Scanner](https://github.com/noobsystems/evidences/wiki/Fingerprint-Scanner)
 - [Implementing other frameworks](https://github.com/noobsystems/evidences/wiki/Implementing-other-frameworks)

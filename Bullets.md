@@ -29,3 +29,7 @@ Permitted players also see the trajectory line.
 <p align="center">
     <img width="60%" height="auto" src="https://github.com/user-attachments/assets/75dfe905-e968-461e-b547-297a2e22cddc" />
 </p>
+
+<br>
+
+### Analysing bullets

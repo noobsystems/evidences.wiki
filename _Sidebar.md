@@ -14,6 +14,8 @@
         - [Leaving bullet casings](https://github.com/noobsystems/evidences/wiki/Bullet-casings#leaving-bullet-casings)
         - [Analysing bullet casings](https://github.com/noobsystems/evidences/wiki/Bullet-casings#analysing-bullet-casings)
     - [Bullets](https://github.com/noobsystems/evidences/wiki/Bullets)
+        - [Leaving bullets](https://github.com/noobsystems/evidences/wiki/Bullets#leaving-bullets)
+        - [Analysing bullets](https://github.com/noobsystems/evidences/wiki/Bullets#analysing-bullets)
     - [Gunshot residues](https://github.com/noobsystems/evidences/wiki/Gunshot-residues)
 - [Evidence Laptops](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops)
     - [Citizens App](https://github.com/noobsystems/evidences/wiki/Citizens-App)

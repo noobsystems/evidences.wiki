@@ -20,3 +20,5 @@ After you filled out every field and clicked on the save button, a new entry in 
 This entry automatically stores the name of the officer that registered the weapon.
 
 Note that it is not possible to register a weapon that already has an entry in the registry again. If you try to do that, you will get a warning.
+
+A registry entry can be edited by clicking on the pen icon and deleted by clicking on the trashcan icon.

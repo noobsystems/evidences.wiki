@@ -8,6 +8,8 @@ The police is supposed to register firearms of citizens by creating a new entry 
     <img width="45%" height="auto" src="https://github.com/user-attachments/assets/f4a05f28-1b23-4b1d-90df-f40746c6b3d7" />
 </p>
 
+### Registering a firearm
+
 To register a firearm, you first have to select a firearm from your inventory in the dropdown. After that, select the citizen which should is the owner of the firearm (you can search for the citizen's name too). The last step is writing an optional note and selecting an appropriate status for the firearm.
 
 <p align="center">

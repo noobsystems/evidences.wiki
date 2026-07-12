@@ -1,10 +1,9 @@
-### Coming Soon
+The Firearms Registry app provides you with an overview of all registered firearms.
 
-This section of the documentation is currently under construction.
+The police is supposed to register firearms of citizens by creating a new entry in the registry.
 
-We are actively working on providing detailed and helpful information here.  
-Please check back soon for updates.
-
-If you have urgent questions in the meantime, feel free to reach out via our GitHub Discussions or Discord server.
-
-Thank you for your patience ❤️
+<p align="center">
+    <img width="40%" height="auto" src="https://github.com/user-attachments/assets/1fb7114f-a0c0-46af-9ce3-c3b8d54c6a67" />
+    <span>&nbsp;&nbsp;&nbsp;</span>
+    <img width="45%" height="auto" src="https://github.com/user-attachments/assets/f4a05f28-1b23-4b1d-90df-f40746c6b3d7" />
+</p>

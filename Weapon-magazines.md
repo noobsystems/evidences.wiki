@@ -29,8 +29,7 @@ Permitted players (as defined in `config.lua`) may collect the magazine in case 
 <br>
 
 ### Analysing magazines
-A collected `collected_magazine` doesn't need to be analyzed as the serial number and name of the associated weapon will be attached to its description:
-
-<p align="center">
-    <img width="299" height="188" alt="grafik" src="https://github.com/user-attachments/assets/3c24f289-300f-43e3-bb22-cbdda7a9273e" />
-</p>
+1. Place an [`evidence_laptop`](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops).
+2. Open the **<img height="20px" src="https://github.com/noobsystems/evidences/blob/main/html/dui/laptop/src/assets/app_icons/ballistics.png" /> Ballistics Analysis App**.
+3. Have an item in your inventory that holds ballistic evidences (i.e. `collected_magazine`, `collected_casing`, `collected_bullet` or `collected_gunshot_residue`)
+4. On the left side of the app, all those items in your inventory and in [`evidence boxes`](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes) are displayed. By selecting an item from the sidebar, the corresponding information will be displayed on the right side. In the upper section, you can see detailed information about the evidence (crime scene, time of collection). You also have the option to add additional notes if needed. In the lower section, you can analyze the item.

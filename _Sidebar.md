@@ -17,6 +17,8 @@
         - [Leaving bullets](https://github.com/noobsystems/evidences/wiki/Bullets#leaving-bullets)
         - [Analysing bullets](https://github.com/noobsystems/evidences/wiki/Bullets#analysing-bullets)
     - [Gunshot residues](https://github.com/noobsystems/evidences/wiki/Gunshot-residues)
+        - [Leaving gunshot residues](https://github.com/noobsystems/evidences/wiki/Gunshot-residues#leaving-gunshot-residues)
+        - [Analysing gunshot residues](https://github.com/noobsystems/evidences/wiki/Gunshot-residues#analysing-gunshot-residues)
 - [Evidence Laptops](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops)
     - [Citizens App](https://github.com/noobsystems/evidences/wiki/Citizens-App)
         - [Linking fingerprint and dna to a citizen](https://github.com/noobsystems/evidences/wiki/Citizens-App#linking-fingerprint-and-dna-to-a-citizen)

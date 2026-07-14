@@ -1,5 +1,21 @@
 ### Leaving gunshot residues
 
+#### Gunshot residues on players
+When a player fires a weapon, gunshot residues will be left on the player's body and clothes. By targetting the player, other players can remove the residues. Permitted players (as defined in `config.lua`) may collect them from the player's body in case they have a `forensic_kit` item with them. They receive a `collected_gunshot_residue` item.
+```lua
+config.permissions = {
+    collect = { -- Allowed jobs and their minimum grades required to collect evidence
+        police = 0,
+        fib = 0
+    }
+}
+```
+
+<p align="center">
+    <img width="45%" height="auto" src="" />
+</p>
+
+<br>
 
 ### Analysing gunshot residues
 1. Place an [`evidence_laptop`](https://github.com/noobsystems/evidences/wiki/Evidence-Laptops).

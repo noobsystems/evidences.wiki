@@ -12,7 +12,7 @@ config.permissions = {
 ```
 
 <p align="center">
-    <img width="45%" height="auto" src="" />
+    <img width="45%" height="auto" src="https://github.com/user-attachments/assets/65570598-daee-49c9-b5d5-f5fdc8f1b4a9" />
 </p>
 
 <br>

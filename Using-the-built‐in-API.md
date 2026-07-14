@@ -89,6 +89,15 @@ exports.evidences:syncEvidence(evidenceType, owner, "atCoords", coords, metadata
 exports.evidences:syncEvidence(evidenceType, owner, "removeFromCoords", coords)
 ```
 
+#### Bind the evidence to coords relative to an entity
+Binds the evidence to a relative position of an entity. It can be destroyed or collected by targetting the location on the entity. While destroying the evidence triggers the `removeFromRelativeEntityCoords()` function, collecting the evidence also transfers it to an item created for that purpose.
+````lua
+---@param entity number The netId of the entity the evidence should be bound to
+---@param coords vector3 The relative coords of the evidence on the entity
+---@param metadata? table
+exports.evidences:syncEvidences(evidenceType, owner, "atRelativeEntityCoords", entity, coords, metadata)
+```
+
 #### Bind the evidence to an item
 You can bind the evidence to an item. Items can hold only one evidence of each type at a time. The currently stored evidence of this type on the item is overwritten. **Items holding evidences are listet in the DNA and Fingerprint Analysis App on the evidence laptop.** Items holding magazine type evidences are labeled with some of the given data.
 ```lua

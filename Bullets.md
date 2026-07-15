@@ -40,3 +40,7 @@ Permitted players also see the trajectory line.
     - ✅ exact match (the bullet originates from the selected weapon, because of imperfections of the weapon's barrel)
     - 〰️ weapon type match (the bullet originates from a weapon of the same type as the selected weapon)
     - ❌ no match
+
+<p align="center">
+    <img width="70%" height="auto" src="https://github.com/user-attachments/assets/94318faf-e208-4637-a5b7-c9c0374501b8" />
+</p>

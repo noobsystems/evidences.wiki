@@ -15,6 +15,17 @@ config.permissions = {
     <img width="45%" height="auto" src="https://github.com/user-attachments/assets/65570598-daee-49c9-b5d5-f5fdc8f1b4a9" />
 </p>
 
+Gunshot residues are removed from players automatically after some time which you can configure in `config.lua`:
+```lua
+config.gunshotResidues = {
+    -- Cron expression defining when gunshot residues on players shall be removed.
+    -- See https://overextended.dev/docs/ox_lib/Cron/Server#cron-expression to learn more about the syntax of cron expressions.
+    -- This adds some intended randomness, e.g. when the cron job runs every 15 minutes, it could happen that the gunshot residues are already
+    -- removed after 1 minute or as late as 15 minutes depending on the time the cron job started.
+    decayCron = "*/15 * * * *" -- default: run every 15 minutes
+}
+```
+
 <br>
 
 ### Analysing gunshot residues

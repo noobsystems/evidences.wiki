@@ -36,3 +36,7 @@ Players drop casings into the footwell of their current vehicle's seat. By targe
     - ✅ exact match (the bullet casing originates from the selected weapon, either because of the microstamped serial number or imperfections of the weapon's material)
     - 〰️ weapon type match (the bullet casing originates from a weapon of the same type as the selected weapon)
     - ❌ no match
+
+<p align="center">
+    <img width="70%" height="auto" src="https://github.com/user-attachments/assets/30ea6749-db99-48a5-bf06-e9a7ba68d1c0" />
+</p>

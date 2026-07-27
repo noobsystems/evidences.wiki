@@ -38,5 +38,5 @@ Players drop casings into the footwell of their current vehicle's seat. By targe
     - ❌ no match
 
 <p align="center">
-    <img width="70%" height="auto" src="https://github.com/user-attachments/assets/68cf4440-058f-4370-85e7-5ec4fa74f8c5" />
+    <img width="70%" height="auto" src="https://github.com/user-attachments/assets/df18c2d3-f12d-4e2a-bd05-fa4091504c4f" />
 </p>

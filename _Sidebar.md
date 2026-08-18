@@ -38,3 +38,4 @@
     - [Listen to analysation of an evidence item](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API#listen-to-analysation-of-an-evidence-item-server-only)
     - [Create or delete evidences](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API#create-or-delete-evidences-and-implement-custom-scenarios)
     - [Create your own evidence type](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API#create-your-own-evidence-type)
+    - [Registering a firearm](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API#registering-a-firearm)

@@ -144,7 +144,19 @@ You can even create your own evidence type, although this requires a little more
     ```
 6.  Finally, you have to register your evidence_type at `/common/evidence_types.lua`. There you can choose messages, conditions for collecting and destroying evidences and decide how your evidence should be visualized when created "atCoords".
 
-#### Registering a firearm
+<br>
+
+### Registering a firearm
+You can add a firearm to the firearms registry using `exports.evidences:registerFirearm(data)`.
+- data: `table`
+    - serial: `string` the serial number of the weapon
+    - item: `string` the name of the weapon item
+    - source: `number` the player id of the player to register the weapon to
+    - registeredBy: `string`
+    - status?: `string` one of `unknown`, `registered`, `lost`, `stolen`, `confiscated`, `destroyed` or `suspended`
+    - reason?: `string` reason for registration
+
+This code example shows how to automatically register a weapon that is bought from Ammunation:
 ```lua
 local hookId = exports.ox_inventory:registerHook("buyItem", nil, {})
 AddEventHandler(hookId, function(success, payload)

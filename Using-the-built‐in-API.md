@@ -91,7 +91,7 @@ exports.evidences:syncEvidence(evidenceType, owner, "removeFromCoords", coords)
 
 #### Bind the evidence to coords relative to an entity
 Binds the evidence to a relative position of an entity. It can be destroyed or collected by targetting the location on the entity. While destroying the evidence triggers the `removeFromRelativeEntityCoords()` function, collecting the evidence also transfers it to an item created for that purpose.
-````lua
+```lua
 ---@param entity number The netId of the entity the evidence should be bound to
 ---@param coords vector3 The relative coords of the evidence on the entity
 ---@param metadata? table
@@ -143,3 +143,24 @@ You can even create your own evidence type, although this requires a little more
     12    }
     ```
 6.  Finally, you have to register your evidence_type at `/common/evidence_types.lua`. There you can choose messages, conditions for collecting and destroying evidences and decide how your evidence should be visualized when created "atCoords".
+
+#### Registering a firearm
+```lua
+local hookId = exports.ox_inventory:registerHook("buyItem", nil, {})
+AddEventHandler(hookId, function(success, payload)
+    if success then
+        if payload.shopType == "Ammunation" then
+            if payload.metadata.serial then
+                exports.evidences:registerFirearm({
+                    serial = payload.metadata.serial,
+                    item = payload.itemName,
+                    registeredBy = payload.shopType,
+                    status = "registered",
+                    source = payload.source,
+                    reason = "had a weapon license"
+                })
+            end
+        end
+    end
+end)
+```

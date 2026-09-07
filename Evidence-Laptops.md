@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Please make sure to set your mouse input method to "Raw Input" (this is the default setting) in your game settings as otherwise you won't be able to use the laptop interface.
+> Please make sure to set your **Mouse Input Method** to "**Raw Input**" (this is the default setting) in your **Keyboard/Mouse settings** as otherwise you won't be able to interact with the laptop interface.
 
 <p align="center">
     <img width="80%" height="auto" src="https://raw.githubusercontent.com/noobsystems/evidences/refs/heads/main/.github/assets/evidence_laptop.gif" />

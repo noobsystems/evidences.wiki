@@ -32,6 +32,7 @@
     - [Firearms Registry App](https://github.com/noobsystems/evidences/wiki/Firearms-Registry-App)
 - [Evidence Boxes](https://github.com/noobsystems/evidences/wiki/Evidence-Boxes)
 - [Fingerprint Scanner](https://github.com/noobsystems/evidences/wiki/Fingerprint-Scanner)
+- [Logger](https://github.com/noobsystems/evidences/wiki/Logger)
 - [Implementing other frameworks](https://github.com/noobsystems/evidences/wiki/Implementing-other-frameworks)
 - [Using the built-in API](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API)
     - [Get a player's biometric data](https://github.com/noobsystems/evidences/wiki/Using-the-built%E2%80%90in-API#get-a-players-biometric-data-server-only)

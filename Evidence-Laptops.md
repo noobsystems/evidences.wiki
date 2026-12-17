@@ -34,3 +34,15 @@ config.permissions = {
     ...
 }
 ```
+
+### Static laptops
+
+Static laptops are placed automatically when the script starts and cannot be picked up by players.
+
+You can configure static laptops in `config.lua`:
+```lua
+-- Static laptops are placed automatically and cannot be picked up
+config.staticLaptops = {
+    vector4(452.9259, -976.1323, 30.1233, 85.1786), -- Example location
+}
+```
